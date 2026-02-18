@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RecipeJS - Functional Cooking Companion</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header>
+        <h1>🍳 RecipeJS - Functional Cooking Companion</h1>
+
+        <div class="search-wrapper">
+            <input 
+                type="text" 
+                id="search-input" 
+                placeholder="Search by title or ingredient..."
+            >
+            <button id="clear-search" style="display:none;">
+                ✖
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ========================= -->
+    <!-- CONTROLS -->
+    <!-- ========================= -->
+
+    <section class="controls">
+
+        <!-- FILTERS -->
+        <div class="filter-section">
+            <h3>Filter Recipes</h3>
+
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="easy">Easy</button>
+            <button class="filter-btn" data-filter="medium">Medium</button>
+            <button class="filter-btn" data-filter="quick">
+                Quick (&lt; 30 min)
+            </button>
+            <button class="filter-btn" data-filter="favorites">
+                Favorites ❤️
+            </button>
+        </div>
+
+        <!-- SORTING -->
+        <div class="sort-section">
+            <h3>Sort Recipes</h3>
+
+            <button class="sort-btn active" data-sort="none">Default</button>
+            <button class="sort-btn" data-sort="name">By Name</button>
+            <button class="sort-btn" data-sort="time">By Time</button>
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ========================= -->
+
+    <main>
+
+        <!-- Recipe Counter -->
+        <p id="recipe-counter">
+            Showing 0 of 0 recipes
+        </p>
+
+        <!-- Recipe Cards Container -->
+        <div id="recipe-container"></div>
+
+    </main>
+
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================= -->
+
+    <script src="app.js"></script>
+
+</body>
+</html>
