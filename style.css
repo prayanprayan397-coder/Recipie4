@@ -1,0 +1,15 @@
+.favorite-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.favorite-btn.favorite {
+    color: red;
+}
+
+#recipe-counter {
+    margin: 15px 0;
+    font-weight: bold;
+}
